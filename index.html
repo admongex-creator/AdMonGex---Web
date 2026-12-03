@@ -121,7 +121,8 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.9
 .t-head{display:grid;grid-template-columns:1.5fr .5fr;gap:32px;align-items:center;margin-bottom:48px}
 .t-head h2{margin-bottom:.4em}
 .t-head .sub{font-size:1.2rem;color:#222;margin:0}
-.t-head .art{padding:16px;max-width:250px;justify-self:end}
+.t-head .art{padding:16px;width:100%;max-width:250px;justify-self:end}
+.t-head .art svg{width:100%;height:auto}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
 .plan{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:22px;
   padding:34px 28px 28px;border:2px solid #eadfb8;box-shadow:0 2px 0 #eadfb8}
@@ -157,7 +158,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.9
 }
 @media (max-width:760px){
   .t-head{grid-template-columns:1fr;gap:22px}
-  .t-head .art{justify-self:start;max-width:200px}
+  .t-head .art{justify-self:start;width:100%;max-width:200px}
 }
 
 /* ===== Información legal (desplegables) ===== */
