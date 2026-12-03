@@ -116,6 +116,50 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.9
 .dash{max-width:520px;margin-inline:auto}
 @media (max-width:900px){ #online .split{gap:40px} }
 
+/* ===== Tarifas ===== */
+#tarifas{background:var(--crema)}
+.t-head{display:grid;grid-template-columns:1.5fr .5fr;gap:32px;align-items:center;margin-bottom:48px}
+.t-head h2{margin-bottom:.4em}
+.t-head .sub{font-size:1.2rem;color:#222;margin:0}
+.t-head .art{padding:16px;max-width:250px;justify-self:end}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:22px;
+  padding:34px 28px 28px;border:2px solid #eadfb8;box-shadow:0 2px 0 #eadfb8}
+.plan h3{font-size:1rem;letter-spacing:.08em;color:var(--verde);margin-bottom:.3em}
+.plan .precio{font-size:2.7rem;font-weight:800;color:var(--verde);line-height:1.1;margin:.1em 0 0}
+.plan .precio small{font-size:1rem;font-weight:600;color:#555}
+.plan .iva{font-size:.9rem;color:#555;margin:0 0 .9em}
+.plan .desc{font-weight:600;margin-bottom:.4em}
+.plan ul{list-style:none;padding:0;margin:14px 0 20px}
+.plan li{position:relative;padding-left:28px;margin-bottom:10px}
+.plan li::before{content:"✓";position:absolute;left:0;top:0;color:var(--oro);font-weight:800}
+.plan ul ul{margin:10px 0 0}
+.plan ul ul li{font-size:.95rem;margin-bottom:7px}
+.plan .nota{margin:auto 0 0;padding-top:14px;border-top:1px dashed #d9cfa6;font-size:.88rem;color:#555}
+.plan .btn{margin-top:20px;text-align:center}
+.plan.top{background:linear-gradient(160deg,var(--verde),var(--verde-2));color:#fff;border-color:var(--oro);
+  transform:scale(1.03);box-shadow:10px 10px 0 var(--oro)}
+.plan.top h3,.plan.top .precio{color:#fff}
+.plan.top .precio small,.plan.top .iva,.plan.top .nota{color:#dbe7d6}
+.plan.top .nota{border-top-color:rgba(255,255,255,.3)}
+.plan.top .btn{background:var(--oro);border-color:var(--oro);color:var(--negro)}
+.plan.top .btn:hover{background:#fff;border-color:#fff}
+.plan .etq-top{position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;
+  background:var(--oro);color:var(--negro);font-weight:800;font-size:.8rem;letter-spacing:.05em;
+  padding:.4em 1.1em;border-radius:999px}
+.plan.custom{border:2px dashed var(--oro);background:#fffdf5}
+.cierre-t{text-align:center;margin-top:64px}
+.cierre-t h3{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--verde)}
+.cierre-t p{margin-inline:auto;font-size:1.1rem}
+@media (max-width:1000px){
+  .plans{grid-template-columns:1fr;max-width:520px;margin-inline:auto;gap:34px}
+  .plan.top{transform:none;box-shadow:8px 8px 0 var(--oro);margin-top:6px}
+}
+@media (max-width:760px){
+  .t-head{grid-template-columns:1fr;gap:22px}
+  .t-head .art{justify-self:start;max-width:200px}
+}
+
 /* ===== Información legal (desplegables) ===== */
 #legal{background:var(--crema);padding:48px 0}
 #legal h2{font-size:1.4rem}
@@ -207,6 +251,7 @@ body{overflow-x:hidden}
       <li><a href="#presentacion">Quiénes somos</a></li>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#online">Plataforma online</a></li>
+      <li><a href="#tarifas">Tarifas</a></li>
       <li><a href="#confianza">Confianza</a></li>
       <li><a class="btn" href="#contacto" style="color:#fff;padding:.55em 1.3em">Contacto</a></li>
     </ul>
@@ -376,6 +421,93 @@ body{overflow-x:hidden}
         <g><circle cx="340" cy="52" r="16" fill="#dda512"/><circle cx="362" cy="42" r="20" fill="#dda512"/><circle cx="388" cy="52" r="15" fill="#dda512"/><rect x="330" y="50" width="70" height="18" rx="9" fill="#dda512"/>
         <path d="M365 52v13M359 60l6 6 6-6" stroke="#033c09" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
       </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TARIFAS ===== -->
+<section id="tarifas">
+  <div class="wrap">
+    <div class="t-head rv">
+      <div>
+        <h2>¿Cansado de que el papeleo se coma tus horas cada mes?</h2>
+        <p class="sub">Delega la administración de tu negocio <strong>desde 35 €/mes</strong> y céntrate en hacer crecer tu negocio.</p>
+      </div>
+      <!-- Ilustración: montón de papeles y reloj (pérdida de tiempo) -->
+      <div class="art">
+        <svg viewBox="0 0 280 220" role="img" aria-label="Ilustración de un montón de papeles y un reloj">
+          <rect x="20" y="70" width="130" height="140" rx="10" fill="#fff" stroke="#033c09" stroke-width="3" transform="rotate(-8 85 140)"/>
+          <rect x="40" y="55" width="130" height="140" rx="10" fill="#fff" stroke="#033c09" stroke-width="3" transform="rotate(4 105 125)"/>
+          <rect x="58" y="80" width="60" height="9" rx="4.5" fill="#033c09"/>
+          <g fill="#cfd8cb"><rect x="58" y="104" width="94" height="7" rx="3.5"/><rect x="58" y="122" width="80" height="7" rx="3.5"/><rect x="58" y="140" width="94" height="7" rx="3.5"/></g>
+          <rect x="58" y="164" width="50" height="12" rx="6" fill="#dda512"/>
+          <circle cx="205" cy="95" r="54" fill="#fff"/>
+          <circle cx="205" cy="95" r="54" fill="none" stroke="#dda512" stroke-width="10"/>
+          <path d="M205 95V58M205 95l24 15" stroke="#033c09" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <circle cx="205" cy="95" r="7" fill="#033c09"/>
+          <circle cx="252" cy="36" r="16" fill="#033c09"/>
+          <text x="252" y="43" text-anchor="middle" font-family="Arial" font-weight="700" font-size="22" fill="#fff">!</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="plans rv">
+      <!-- Pack Basic -->
+      <article class="plan">
+        <h3>PACK BASIC</h3>
+        <p class="precio">35 €<small>/mes</small></p>
+        <p class="iva">(+ IVA)</p>
+        <p class="desc">Ideal para autónomos que buscan orden y cumplir con su asesoría.</p>
+        <ul>
+          <li>Gestión de hasta 35 facturas/mes</li>
+          <li>Enlace directo con tu asesoría</li>
+          <li>Análisis mensual de ingresos y gastos</li>
+        </ul>
+        <p class="nota">Ampliable hasta 65 facturas (+7 € por cada bloque de 10 facturas).</p>
+        <a class="btn sec" href="#contacto">Solicitar información</a>
+      </article>
+
+      <!-- Pack Standard (destacado) -->
+      <article class="plan top">
+        <span class="etq-top">★ EL MÁS ELEGIDO ★</span>
+        <h3>PACK STANDARD</h3>
+        <p class="precio">65 €<small>/mes</small></p>
+        <p class="iva">(+ IVA)</p>
+        <p class="desc">Control total y digitalización para tu negocio.</p>
+        <ul>
+          <li>Gestión de hasta 80 facturas/mes</li>
+          <li>Enlace directo con tu asesoría</li>
+          <li>Acceso a Plataforma Web y App móvil con:
+            <ul>
+              <li>Análisis mensual de ingresos y gastos</li>
+              <li>Base de datos de clientes y proveedores</li>
+              <li>Control y estado de facturas pendientes de cobro</li>
+              <li>VERI*FACTU</li>
+            </ul>
+          </li>
+        </ul>
+        <p class="nota">¿Superas las 80? Amplía por +7 € cada bloque de 10 facturas.</p>
+        <a class="btn" href="#contacto">Solicitar información</a>
+      </article>
+
+      <!-- Servicios a medida y proyectos puntuales -->
+      <article class="plan custom">
+        <h3>¿NECESITAS ALGO MÁS ESPECÍFICO?</h3>
+        <p class="desc">Creamos planes personalizados o proyectos puntuales adaptados a tu empresa:</p>
+        <ul>
+          <li>Conciliación bancaria mensual</li>
+          <li>Implantación de archivo digital en la nube</li>
+          <li>Puesta al día de facturación atrasada</li>
+          <li>Packs a medida para volúmenes superiores</li>
+        </ul>
+        <a class="btn sec" href="#contacto" style="margin-top:auto">Cuéntanos tu caso</a>
+      </article>
+    </div>
+
+    <div class="cierre-t rv">
+      <h3>¿No sabes qué encaja mejor con tu negocio?</h3>
+      <p>Cuéntanos qué necesidades tienes y te asesoramos sin compromiso.</p>
+      <a class="btn" href="#contacto">Hablar con AdMonGex</a>
     </div>
   </div>
 </section>
